@@ -1,7 +1,7 @@
 {
   "name": "RiverBeats",
   "short_name": "RiverBeats",
-  "description": "A desert arcade game set to the River Beats library.",
+  "description": "An arcade game set to the River Beats library.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
