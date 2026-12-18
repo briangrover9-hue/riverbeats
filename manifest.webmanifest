@@ -1,7 +1,7 @@
 {
-  "name": "RiverBeats",
-  "short_name": "RiverBeats",
-  "description": "An arcade game set to the River Beats library.",
+  "name": "Record Run",
+  "short_name": "Record Run",
+  "description": "An arcade runner set to the beats of River Beats.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
